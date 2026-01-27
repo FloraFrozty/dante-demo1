@@ -603,13 +603,13 @@ export default function Home() {
             </span>
           </div>
         </div> */}
-        <div className="flex flex-col p-8 z-20 w-3/4 text-center">
+        <div className="flex flex-col py-8 z-20 w-5/6 text-center">
           <div className="mb-4">
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ type: 'spring', stiffness: 120, damping: 20 }}
-              className="text-8xl text-neutral-800 font-semibold mb-8"
+              className="text-5xl xl:text-8xl text-neutral-800 font-semibold text-center items-center justify-center mb-8"
             >
               This is DANTE speaking!
             </motion.h1>
@@ -622,7 +622,7 @@ export default function Home() {
               <i>&ldquo;Overwhelming moments can lowkey strike as fast as lightning, so your way to release and vent should be just as fast.&rdquo;</i>
             </motion.h3>
           </div>
-          <div className="flex gap-x-8 place-content-center">
+          <div className="flex-col xl:flex-row items-center justify-center">
             <motion.button
               onClick={() => {
                 if (nextRef.current) {
@@ -635,7 +635,7 @@ export default function Home() {
               initial={{ opacity: 1, y: 0 }}
               whileHover={{ opacity: 1, y: -4, scale: 1.2, backgroundColor: "#ffbd33" }}
               transition={{ type: "spring", stiffness: 500 }}
-              className="text-md text-light text-neutral-800 bg-amber-300 py-2 px-8 rounded-full"
+              className="text-md text-light text-neutral-800 bg-amber-300 py-2 px-8 m-1 xl:m-0 xl:mx-4 rounded-full"
             >
               about me? :3
             </motion.button>
@@ -648,7 +648,7 @@ export default function Home() {
               initial={{ opacity: 1, y: 0 }}
               whileHover={{ opacity: 1, y: -4, scale: 1.2, backgroundColor: "#ffbd33" }}
               transition={{ type: "spring", stiffness: 500 }}
-              className="text-md text-light text-neutral-800 bg-amber-300 py-2 px-8 rounded-full"
+              className="text-md text-light text-neutral-800 bg-amber-300 py-2 px-8 m-1 xl:m-0 xl:mx-4 rounded-full"
             >
               read tarot with me!
             </motion.button>
@@ -661,26 +661,26 @@ export default function Home() {
         </div>
         </div>
         <div ref={nextRef} className="relative flex place-content-center items-center justify-center min-h-screen min-w-screen bg-amber-300/95">
-          <div className="flex w-3/4 px-32 place-content-between gap-x-24">
+          <div className="flex w-5/6">
             <span className="place-content-center align-center">
-              <h1 className="text-9xl text-neutral-800 font-bold">
+              <h1 className="text-5xl xl:text-9xl text-neutral-800 font-bold py-4">
                 DANTE
               </h1>
               <p className="text-xl font-light text-neutral-800 mb-4">
                 <i>[dan-tae]</i> (n.) - an AI-companion tailored with user preferences to vibe with you, understand you, support you, relate to you, or just sit there and listen AT ANY TIME.
               </p>
               <br />
-              <p className="text-md font-light text-neutral-800 mb-4 italic">
+              <p className="hidden xl:flex text-md font-light text-neutral-800 mb-4 italic">
                 &ldquo;Life today can feel like too much. There are always things to do, choices to make, and distractions that never stop. Therefore, DANTE is here to help you understand yourself better, cope with the challenges you face, and grow together with you.&rdquo;
               </p>
-              <p className="text-md font-light text-neutral-800 mb-4 italic">
+              <p className="hidden xl:flex text-md font-light text-neutral-800 mb-4 italic">
                 &quot;But how are we <b>different</b> than other solutions? Stay tuned, I guess :3&quot;
               </p>
             </span>
           </div>
         </div>
         <div className="relative flex place-content-center items-center justify-center w-full py-24 bg-neutral-950 z-0">
-          <div className="flex w-screen px-64 place-content-center">
+          <div className="flex w-screen place-content-center">
             {/* <span className="w-1/2 place-content-center align-center">
               <h1 className="text-9xl text-neutral-800 font-bold">
                 DANTE
